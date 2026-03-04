@@ -14,6 +14,9 @@ Aquí aprenderás a:
 - Tener una cuenta con acceso a OCI: https://cloud.oracle.com
 - Tener permisos para crear compartments, políticas y base de datos.
 - Iniciar sesión en la **Consola de OCI**.
+- Tener instalado **Visual Studio Code (VS Code)**: https://code.visualstudio.com/
+- Instalar desde el **Marketplace de VS Code** la _extensión_ **Oracle SQL Developer**.
+- Instalar la _extensión_ **Cline** en VS Code.
 
 > Solo se debe usar la región `US Midwest (Chicago)`: https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm
 
@@ -162,6 +165,7 @@ region=us-chicago-1
 compartment_id = ocid1.compartment.oc1..a
 ```
 ---
+
 
 
 
